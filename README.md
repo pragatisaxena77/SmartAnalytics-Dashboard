@@ -81,7 +81,7 @@ SmartAnalytics/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pragatisaxena77/SmartAnalytics-Dashboard.git
 ```
 
 Install dependencies:
