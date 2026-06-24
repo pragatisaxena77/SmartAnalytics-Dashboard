@@ -63,6 +63,7 @@ SmartAnalytics is an AI-powered data analytics dashboard built using Python and 
 
 ##  Project Structure
 
+```text
 SmartAnalytics/
 │
 ├── app.py
@@ -72,7 +73,8 @@ SmartAnalytics/
 ├── report.py
 ├── requirements.txt
 ├── README.md
-└── sample_data.csv
+└── .gitignore
+```
 
 ---
 
@@ -81,7 +83,7 @@ SmartAnalytics/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pragatisaxena77/SmartAnalytics-Dashboard.git
 ```
 
 Install dependencies:
